@@ -8,9 +8,8 @@ Stanford Network Analysis Platform (SNAP) is a general purpose, high performance
 SNAP is being constantly expanded with new functionality, including support for big-memory multi-core machines with 12TB RAM and 288 CPU cores.
 
 SNAP implementation: C++;
-****
 
-****
 networkx: No multithreading found yet;
+
 networkx implementation: python;
 ****
